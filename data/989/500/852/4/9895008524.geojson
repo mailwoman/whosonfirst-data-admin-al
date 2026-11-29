@@ -9,6 +9,19 @@
     "geom:bbox":"20.06977,42.35973,20.06977,42.35973",
     "geom:latitude":42.35973,
     "geom:longitude":20.06977,
+    "gn:admin1_code":"47",
+    "gn:admin2_code":"10944408",
+    "gn:asciiname":"Tropoje",
+    "gn:country_code":"AL",
+    "gn:dem":405,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11837761,
+    "gn:latitude":42.35973,
+    "gn:longitude":20.06977,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Tropoje",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421200781 (Tropoj\u00eb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11837761: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11837761"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008524,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Tropoje",
     "wof:parent_id":421200781,
     "wof:placetype":"locality",

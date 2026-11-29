@@ -9,6 +9,20 @@
     "geom:bbox":"20.01311,40.73701,20.01311,40.73701",
     "geom:latitude":40.73701,
     "geom:longitude":20.01311,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"10944368",
+    "gn:asciiname":"Kodras",
+    "gn:country_code":"AL",
+    "gn:dem":345,
+    "gn:elevation":343,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494851,
+    "gn:latitude":40.73701,
+    "gn:longitude":20.01311,
+    "gn:modification_date":"2025-08-09",
+    "gn:name":"Kodras",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421187685 (Berat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494851: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494851"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +74,7 @@
         }
     ],
     "wof:id":9895008548,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Kodras",
     "wof:parent_id":421187685,
     "wof:placetype":"locality",

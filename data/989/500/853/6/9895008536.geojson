@@ -9,6 +9,19 @@
     "geom:bbox":"19.84339,40.4965,19.84339,40.4965",
     "geom:latitude":40.4965,
     "geom:longitude":19.84339,
+    "gn:admin1_code":"44",
+    "gn:admin2_code":"10944390",
+    "gn:asciiname":"Shahaj",
+    "gn:country_code":"AL",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12034703,
+    "gn:latitude":40.4965,
+    "gn:longitude":19.84339,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Shahaj",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720879 (Mallakast\u00ebr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12034703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12034703"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008536,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Shahaj",
     "wof:parent_id":1108720879,
     "wof:placetype":"locality",

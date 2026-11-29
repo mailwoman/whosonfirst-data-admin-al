@@ -9,6 +9,19 @@
     "geom:bbox":"20.01833,40.60472,20.01833,40.60472",
     "geom:latitude":40.60472,
     "geom:longitude":20.01833,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"10944370",
+    "gn:asciiname":"Kucove",
+    "gn:country_code":"AL",
+    "gn:dem":496,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":865134,
+    "gn:latitude":40.60472,
+    "gn:longitude":20.01833,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Ku\u00e7ov\u00eb",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720891 (Poli\u00e7an), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 865134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/865134"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008517,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Ku\u00e7ov\u00eb",
     "wof:parent_id":1108720891,
     "wof:placetype":"locality",

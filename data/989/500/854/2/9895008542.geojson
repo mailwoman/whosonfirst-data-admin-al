@@ -9,7 +9,20 @@
     "geom:bbox":"19.82107,40.69559,19.82107,40.69559",
     "geom:latitude":40.69559,
     "geom:longitude":19.82107,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"10944372",
+    "gn:asciiname":"Cete",
+    "gn:country_code":"AL",
+    "gn:dem":386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500764,
+    "gn:latitude":40.69559,
+    "gn:longitude":19.82107,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"\u00c7et\u00eb",
     "gn:population":307,
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720907 (Ura Vajgurore), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500764"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008542,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"\u00c7et\u00eb",
     "wof:parent_id":1108720907,
     "wof:placetype":"locality",
