@@ -9,6 +9,19 @@
     "geom:bbox":"19.86107,40.39178,19.86107,40.39178",
     "geom:latitude":40.39178,
     "geom:longitude":19.86107,
+    "gn:admin1_code":"45",
+    "gn:admin2_code":"10944399",
+    "gn:asciiname":"Zotaj",
+    "gn:country_code":"AL",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12020421,
+    "gn:latitude":40.39178,
+    "gn:longitude":19.86107,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Zotaj",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720885 (Memaliaj), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12020421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12020421"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008533,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Zotaj",
     "wof:parent_id":1108720885,
     "wof:placetype":"locality",

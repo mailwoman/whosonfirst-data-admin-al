@@ -9,6 +9,19 @@
     "geom:bbox":"19.88194,40.975,19.88194,40.975",
     "geom:latitude":40.975,
     "geom:longitude":19.88194,
+    "gn:admin1_code":"43",
+    "gn:admin2_code":"10944381",
+    "gn:asciiname":"Belsh",
+    "gn:country_code":"AL",
+    "gn:dem":217,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":3186093,
+    "gn:latitude":40.975,
+    "gn:longitude":19.88194,
+    "gn:modification_date":"2024-07-11",
+    "gn:name":"Belsh",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720847 (Belsh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3186093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3186093"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008520,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Belsh",
     "wof:parent_id":1108720847,
     "wof:placetype":"locality",

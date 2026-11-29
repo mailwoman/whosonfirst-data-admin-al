@@ -9,6 +9,19 @@
     "geom:bbox":"19.55858,40.76806,19.55858,40.76806",
     "geom:latitude":40.76806,
     "geom:longitude":19.55858,
+    "gn:admin1_code":"44",
+    "gn:admin2_code":"10944388",
+    "gn:asciiname":"Rrapi i Gresallise",
+    "gn:country_code":"AL",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12038165,
+    "gn:latitude":40.76806,
+    "gn:longitude":19.55858,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Rrapi i Gresallis\u00eb",
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421187687 (Fier), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12038165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12038165"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895008537,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Rrapi i Gresallis\u00eb",
     "wof:parent_id":421187687,
     "wof:placetype":"locality",

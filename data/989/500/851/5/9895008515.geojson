@@ -9,7 +9,20 @@
     "geom:bbox":"20.05833,39.90639,20.05833,39.90639",
     "geom:latitude":39.90639,
     "geom:longitude":20.05833,
+    "gn:admin1_code":"51",
+    "gn:admin2_code":"10944423",
+    "gn:asciiname":"Finiq",
+    "gn:country_code":"AL",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":363363,
+    "gn:latitude":39.90639,
+    "gn:longitude":20.05833,
+    "gn:modification_date":"2026-06-05",
+    "gn:name":"Finiq",
     "gn:population":1333,
+    "gn:timezone":"Europe/Tirane",
     "iso:country":"AL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720857 (Finiq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 363363: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/363363"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008515,
-    "wof:lastmodified":1795735136,
+    "wof:lastmodified":1795932327,
     "wof:name":"Finiq",
     "wof:parent_id":1108720857,
     "wof:placetype":"locality",
